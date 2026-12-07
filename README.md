@@ -1,210 +1,103 @@
-<!-- Banner -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/auladwd/auladwd/main/assets/banner.jpg" width="100%" alt="Md. Aulad Hossen - DevOps Engineer Banner"/>
-</p>
+# Hi, I'm Md. Aulad Hossen 👋
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I%27m+Md.+Aulad+Hossen;DevOps+Engineer+%7C+Cloud+Enthusiast;MERN+Stack+Developer;Infrastructure+as+Code+Practitioner" alt="Typing SVG" />
-</h1>
+### DevOps & Cloud Engineer · AWS · Terraform · Kubernetes · Argo CD · CI/CD
 
-<h3 align="center">🚀 Building Scalable Infrastructure · Automating Everything · Empowering Developers</h3>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=auladwd&label=Profile+Views&color=00D9FF&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/auladwd?label=Followers&style=for-the-badge&color=7C3AED&labelColor=0d1b2a" />
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-auladwd-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/auladwd)
+[![Portfolio](https://img.shields.io/badge/Portfolio-auladhossen.com-0284C7?style=flat&logo=googlechrome&logoColor=white)](https://auladhossen.com)
+[![Email](https://img.shields.io/badge/Email-auladinfo%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:auladinfo@gmail.com)
+![Location](https://img.shields.io/badge/Dhaka%2C%20Bangladesh-Open%20to%20Global%20Remote-10B981?style=flat)
 
 ---
 
-## 👨‍💻 About Me
+## 🧭 About Me
 
-```yaml
-name       : Md. Aulad Hossen
-role       : DevOps Engineer | MERN Stack Developer
-location   : Dhaka, Bangladesh 🇧🇩
-email      : auladinfo@gmail.com
-website    : https://auladhossen.com
-focus      : DevOps, Cloud Infrastructure & Automation
-learning   : Kubernetes, AWS, Terraform, CI/CD Pipelines
-philosophy : "Automate Everything. Ship Faster. Fail Safely."
-```
-
-- 🔭 Currently working on **CI/CD Pipelines, Docker, Kubernetes & Cloud Infrastructure**
-- 🌱 Advancing skills in **AWS, Terraform, Ansible & DevSecOps**
-- 🧩 Background in **Full-Stack Development** with ReactJS, NodeJS & MongoDB
-- 📝 I practice building infrastructure-as-code and automation workflows every day
-- 💼 Portfolio: [auladhossen.com](https://auladhossen.com) · Resume: *Available on Request*
-- 📩 Reach me: **auladinfo@gmail.com**
+- **13+ years of enterprise IT** on Bangladesh's national identity and electoral-roll programs under the **Election Commission Secretariat** (IDEA Project Phase 1 & 2, PERP & FINIDC).
+- **Assistant Programmer since 2021**: I build internal web applications (Task Management, HRM) with **Next.js and the MERN stack**.
+- **Hands-on DevOps engineering**: I built cloud, container, CI/CD, GitOps and observability projects in structured training (bongodev / Ostad) and keep practising in independent labs. Every project is public below.
+- I'm looking for a **DevOps / Cloud Engineering role** where I can combine software development experience with infrastructure automation.
 
 ---
 
-## 🌐 Connect With Me
+## 🛠️ Tech Stack
 
-<p align="left">
-  <a href="https://linkedin.com/in/auladwd" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/auladwd" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:auladinfo@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://auladhossen.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=firefox&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/auladwd" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://stackoverflow.com/users/auladwd" target="_blank">
-    <img src="https://img.shields.io/badge/StackOverflow-F48024?style=for-the-badge&logo=stackoverflow&logoColor=white" />
-  </a>
-</p>
-
----
-
-# 🛠️ Technology Stack
-
-## ⚙️ DevOps & Cloud (Primary Focus)
+| Domain | Tools |
+| :--- | :--- |
+| **Cloud & IaC** | AWS (EC2, VPC, public/private subnets, NAT Gateway, RDS, S3, IAM, Security Groups) · Terraform modules · LocalStack |
+| **Containers & Orchestration** | Docker · Docker Compose · Kubernetes (kubeadm, kind, Minikube) · Helm · Nginx reverse proxy |
+| **CI/CD & GitOps** | GitHub Actions · Jenkins · Argo CD · Docker Hub · commit-SHA image tagging · Trivy image scanning |
+| **Observability** | Prometheus · Grafana · Loki · Promtail · Alertmanager · Node Exporter |
+| **Linux & Security** | Linux administration · Oracle Linux · SSH hardening · UFW · IAM roles (least privilege) · Bash |
+| **Software Development** | JavaScript · TypeScript · Node.js · Express.js · React · Next.js · Socket.IO · REST APIs · JWT · Firebase Auth |
+| **Data** | MongoDB · PostgreSQL · Redis · Amazon RDS · Oracle Data Integrator 11g (training) |
 
 <p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/Argo%20CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
 </p>
 
 ---
 
-## 🧩 Languages
+## 🚀 Featured DevOps Projects
 
-<p>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</p>
+| Project | What I built | Stack |
+| :--- | :--- | :--- |
+| **[GitOps Delivery Pipeline](https://github.com/auladwd/gitops-k8s-argocd-pipeline)** | Dev/Stage/Prod delivery for a React + Express/Socket.IO chat app. GitHub Actions builds images, tags them with the commit SHA, pushes them to Docker Hub and commits the new tag to the GitOps repo; Argo CD syncs each environment. | `Kubernetes` `Argo CD` `GitHub Actions` `Terraform` |
+| **AWS Three-Tier Infrastructure with Terraform** *(repo coming soon)* | Modular Terraform for a VPC with public/private subnets, NAT gateway and bastion host, plus EC2 and RDS, IAM roles for S3 access and security groups, wired into GitHub Actions. | `AWS` `Terraform` `VPC` `RDS` |
+| **[Observability Stack for a 3-Tier App](https://github.com/auladwd/observability-prometheus-grafana-loki)** | A React/Express/PostgreSQL app on EC2 with a separate monitoring server running Prometheus, Grafana, Loki and Alertmanager, with Node, Nginx, PostgreSQL and custom app exporters. | `Prometheus` `Grafana` `Loki` `AWS EC2` |
+| **[CI/CD & DevSecOps Pipeline](https://github.com/auladwd/cicd-devsecops-github-actions-trivy)** | GitHub Actions pipeline with ESLint and tests, a multi-stage non-root image, a Trivy scan that fails on HIGH/CRITICAL CVEs, and SHA + semantic version tags pushed to Docker Hub. | `GitHub Actions` `Trivy` `Docker` |
+| **[Kubernetes Microservices with Helm](https://github.com/auladwd/kubernetes-helm-microservices)** | API gateway, task service and Redis on Minikube with NGINX Ingress, ConfigMaps/Secrets, probes, rolling updates, HPA, and a Helm chart with prod overrides. | `Kubernetes` `Helm` `HPA` `Ingress` |
+| **[Multi-Tier Docker Compose + Nginx](https://github.com/auladwd/docker-compose-nginx-multi-tier)** | Nginx reverse proxy, Node.js API, PostgreSQL and Redis with multi-stage Alpine images, non-root containers, an internal backend network, health checks and rate limiting. | `Docker Compose` `Nginx` `PostgreSQL` `Redis` |
 
----
-
-## ⚛️ MERN Stack (Full-Stack Background)
-
-<p>
-  <img src="https://img.shields.io/badge/ReactJS-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/NextJS-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NodeJS-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ExpressJS-000000?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-</p>
+**More labs:** [LocalStack event-driven serverless](https://github.com/auladwd/localstack-serverless-lab) · [AWS EC2, IAM & Linux hardening](https://github.com/auladwd/aws-ec2-iam-linux-hardening) · [Jenkins pipeline demo](https://github.com/auladwd/jenkins-demo-app)
 
 ---
 
-## 🎨 Frontend & CSS Frameworks
+## 💼 Experience — Election Commission Secretariat, Bangladesh
 
-<p>
-  <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-</p>
+**Assistant Programmer** · IDEA Project (2nd Phase) · *Nov 2021 – Present*
+- Develop and enhance internal applications that support project operations, including Task Management and Human Resource Management (HRM).
+- Built a Task Management application with Next.js, MongoDB, Tailwind CSS, DaisyUI and Firebase Authentication. It has role-based access (Super Admin, Team Leader, Staff), analytics dashboards, PDF/Excel reports, notifications and activity logging.
 
----
+**Technical Expert** · IDEA Project · *Oct 2018 – Oct 2021*
 
-## ☁️ Deployment & Hosting Platforms
+**Technical Support** · IDEA Project · *Apr 2013 – Oct 2018*
 
-<p>
-  <img src="https://img.shields.io/badge/AWS EC2-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-</p>
+**Technical Expert (Field Level)** · PERP & FINIDC Project · *Jul 2012 – Dec 2012*
 
 ---
 
-## 🔒 DevSecOps & Security
+## 🎓 Training & Education
 
-<p>
-  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=aquasec&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
-</p>
-
----
-
-## 🎨 Design & Graphics
-
-<p>
-  <img src="https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white"/>
-</p>
-
----
-
-## 🗺️ DevOps Roadmap & Current Goals
-
-```
-✅ Linux & Bash  →  ✅ Git & GitHub  →  ✅ Docker & Containers
-     ↓
-✅ CI/CD (Jenkins & GitHub Actions)  →  ✅ Kubernetes
-     ↓
-🔄 AWS Cloud (EC2, S3, IAM, VPC)  →  🎯 Terraform (IaC)
-     ↓
-🎯 Prometheus & Grafana (Monitoring)  →  🎯 DevSecOps & Security
-```
-
-> ✅ Completed &nbsp;&nbsp; 🔄 In Progress &nbsp;&nbsp; 🎯 Next Target
+- **DevOps & Cloud Engineering**: bongodev / Ostad (completed)
+- **Complete Web Development with MERN Stack**: Programming Hero (completed)
+- **Network Administration (Windows & Linux)** and **Website Design, Development & Outsourcing**: Bangladesh Computer Council (BCC)
+- **Oracle Linux System Administration · Oracle Data Integrator 11g · Unix & Linux Essentials**: Tiger IT Bangladesh
+- **Diploma in Computer Science & Application**: Bangladesh Open University
+- **PGD in Human Resource Management**: Bangladesh Institute of Management
+- **Master's in Management**: National University
 
 ---
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=auladwd&show_icons=true&theme=tokyonight&border_color=00D9FF&title_color=00D9FF&icon_color=7C3AED&hide_border=false" />
-  <img width="49%" src="https://streak-stats.demolab.com/?user=auladwd&theme=tokyonight&border=00D9FF&ring=7C3AED&fire=00FFB3&currStreakLabel=00D9FF" />
-</p>
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=auladwd&layout=compact&theme=tokyonight&border_color=00D9FF&title_color=00D9FF&hide_border=false" />
-  <img width="49%" src="https://activity-graph.herokuapp.com/graph?username=auladwd&bg_color=0d1b2a&color=00D9FF&line=7C3AED&point=00FFB3&area=true&hide_border=false" />
+<p align="left">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=auladwd&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="160" src="https://streak-stats.demolab.com/?user=auladwd&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
 
-## 🏆 GitHub Trophies
+## 📫 Contact
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://trophies.demolab.com/?username=auladwd&theme=tokyonight&column=7&margin-w=10&margin-h=10&no-bg=false" />
-  </a>
-</p>
+[auladhossen.com](https://auladhossen.com) · [LinkedIn](https://linkedin.com/in/auladwd) · [auladinfo@gmail.com](mailto:auladinfo@gmail.com)
 
----
-
-## 📈 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/auladwd/auladwd/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</p>
-
----
-
-<p align="center">
-  <b>🚀 "Automate Everything. Ship Faster. Fail Safely." 🚀</b>
-  <br/><br/>
-  ⭐️ If you find my work useful, feel free to star my repositories!
-  <br/><br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=80&section=footer" width="100%"/>
-</p>
+*Open to remote DevOps / Cloud Engineering roles and contract work.*
