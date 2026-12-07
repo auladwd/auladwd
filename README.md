@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.svg" alt="Md. Aulad Hossen — DevOps & Cloud Engineer" width="100%" />
+</p>
+
 # Hi, I'm Md. Aulad Hossen 👋
 
 ### DevOps & Cloud Engineer · AWS · Terraform · Kubernetes · Argo CD · CI/CD
