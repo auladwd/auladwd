@@ -55,7 +55,7 @@
 | Project | What I built | Stack |
 | :--- | :--- | :--- |
 | **[GitOps Delivery Pipeline](https://github.com/auladwd/gitops-k8s-argocd-pipeline)** | Dev/Stage/Prod delivery for a React + Express/Socket.IO chat app. GitHub Actions builds images, tags them with the commit SHA, pushes them to Docker Hub and commits the new tag to the GitOps repo; Argo CD syncs each environment. | `Kubernetes` `Argo CD` `GitHub Actions` `Terraform` |
-| **AWS Three-Tier Infrastructure with Terraform** *(repo coming soon)* | Modular Terraform for a VPC with public/private subnets, NAT gateway and bastion host, plus EC2 and RDS, IAM roles for S3 access and security groups, wired into GitHub Actions. | `AWS` `Terraform` `VPC` `RDS` |
+| **[AWS Three-Tier Infrastructure with Terraform](https://github.com/auladwd/aws-terraform-serverless-platform)** | Cost-optimized AWS cloud platform built with modular Terraform (VPC, IMDSv2 EC2 + SSM, encrypted S3, API Gateway v2, Python 3.12 Lambda, DynamoDB, Budgets) and GitHub Actions CI/CD + Trivy IaC security scanning. | `AWS` `Terraform` `VPC` `RDS` |
 | **[Observability Stack for a 3-Tier App](https://github.com/auladwd/observability-prometheus-grafana-loki)** | A React/Express/PostgreSQL app on EC2 with a separate monitoring server running Prometheus, Grafana, Loki and Alertmanager, with Node, Nginx, PostgreSQL and custom app exporters. | `Prometheus` `Grafana` `Loki` `AWS EC2` |
 | **[CI/CD & DevSecOps Pipeline](https://github.com/auladwd/cicd-devsecops-github-actions-trivy)** | GitHub Actions pipeline with ESLint and tests, a multi-stage non-root image, a Trivy scan that fails on HIGH/CRITICAL CVEs, and SHA + semantic version tags pushed to Docker Hub. | `GitHub Actions` `Trivy` `Docker` |
 | **[Kubernetes Microservices with Helm](https://github.com/auladwd/kubernetes-helm-microservices)** | API gateway, task service and Redis on Minikube with NGINX Ingress, ConfigMaps/Secrets, probes, rolling updates, HPA, and a Helm chart with prod overrides. | `Kubernetes` `Helm` `HPA` `Ingress` |
@@ -86,7 +86,6 @@
 - **Network Administration (Windows & Linux)** and **Website Design, Development & Outsourcing**: Bangladesh Computer Council (BCC)
 - **Oracle Linux System Administration · Oracle Data Integrator 11g · Unix & Linux Essentials**: Tiger IT Bangladesh
 - **Diploma in Computer Science & Application**: Bangladesh Open University
-- **PGD in Human Resource Management**: Bangladesh Institute of Management
 - **Master's in Management**: National University
 
 ---
